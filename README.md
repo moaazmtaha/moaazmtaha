@@ -19,4 +19,5 @@ Selected public work:
 
 - Website: [moaaztaha.com](https://moaaztaha.com)
 - Public research: [moaaztaha.com/research](https://moaaztaha.com/research)
+- Bugcrowd: [MoaazTaha](https://bugcrowd.com/h/MoaazTaha)
 - LinkedIn: [moaaz-taha](https://www.linkedin.com/in/moaaz-taha/)
