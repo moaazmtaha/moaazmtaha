@@ -14,6 +14,7 @@ Selected public work:
 - Five CVE records, including an [access-control bypass in SolarWinds Web Help Desk](https://www.solarwinds.com/trust-center/security-advisories/cve-2021-32076)
 - Named in [Bugcrowd’s Q3 2020 P1 Warriors](https://www.bugcrowd.com/blog/announcing-our-p1-warriors-for-q3-2020/)
 - Acknowledged through the [Google Bug Hunters programme](https://bughunter.withgoogle.com/profile/ee24e782-6d7f-49c1-a619-6cc8cc016a8f)
+- Named by [Esri’s responsible-disclosure programme](https://trust.arcgis.com/en/security-concern/)
 - GCPN, OSEP, OSCP and OSWP [issuer records](https://www.credly.com/users/moaaz-taha/badges/credly)
 
 - Website: [moaaztaha.com](https://moaaztaha.com)
