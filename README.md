@@ -15,7 +15,7 @@ Selected public work:
 - Named in [Bugcrowd’s Q3 2020 P1 Warriors](https://www.bugcrowd.com/blog/announcing-our-p1-warriors-for-q3-2020/)
 - Acknowledged through the [Google Bug Hunters programme](https://bughunter.withgoogle.com/profile/ee24e782-6d7f-49c1-a619-6cc8cc016a8f)
 - Named by [Esri’s responsible-disclosure programme](https://trust.arcgis.com/en/security-concern/)
-- GCPN, OSEP, OSCP and OSWP [issuer records](https://www.credly.com/users/moaaz-taha/badges/credly), plus a [CRTO issuer record](https://eu.badgr.com/public/assertions/7-dkywJ0RdCjE1A5ZTYGsg)
+- GCPN, OSEP, OSCP and OSWP [issuer records](https://www.credly.com/users/moaaz-taha/badges/credly), plus issuer records for [CRTO](https://eu.badgr.com/public/assertions/7-dkywJ0RdCjE1A5ZTYGsg) and [eWPTX](https://certs.ine.com/ad4e677f-ccc5-4ab9-b59c-9f923ccc78ff)
 
 - Website: [moaaztaha.com](https://moaaztaha.com)
 - Public research: [moaaztaha.com/research](https://moaaztaha.com/research)
