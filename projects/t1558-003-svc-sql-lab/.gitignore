@@ -1,0 +1,13 @@
+# Never commit lab evidence or credential-adjacent artifacts.
+evidence/
+*.evtx
+*.kirbi
+*.ccache
+*.kdc
+*.hash
+*.hashes
+*.pcap
+*.pcapng
+*.dmp
+*.etl
+*.jsonl
